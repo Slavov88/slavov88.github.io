@@ -1,4 +1,5 @@
 ---
+layout: single
 permalink: /
 title: ""
 excerpt: "Aleksandar Slavov, independent AI researcher. Research on foundation models, attention mechanisms, AI agents, and video world models."
@@ -9,6 +10,7 @@ redirect_from:
 ---
 
 <style>
+#main .page { width: 100%; float: none; padding: 0; }
 .page__content { font-size: .95rem; line-height: 1.65; }
 .section-heading { font-size: 1.32rem; letter-spacing: .01em; font-weight: 700; margin: 1.4em 0 .6em; display: flex; align-items: center; gap: .5rem; border-bottom: 0; padding-bottom: 0; }
 .section-heading::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(17,134,89,.35), rgba(17,134,89,0)); }
