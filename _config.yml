@@ -1,0 +1,66 @@
+locale: "en-US"
+site_theme: "default"
+title: "Aleksandar Slavov"
+title_separator: "-"
+name: "Aleksandar Slavov"
+description: "Aleksandar Slavov, independent AI researcher. Research on foundation models, attention mechanisms, AI agents, and video world models."
+url: "https://slavov88.github.io"
+baseurl: ""
+repository: "Slavov88/slavov88.github.io"
+og_image: "/images/portrait.png"
+breadcrumbs: false
+search: false
+future: true
+
+social:
+  type: Person
+  name: "Aleksandar Slavov"
+  links:
+    - "https://github.com/Slavov88"
+    - "https://openreview.net/profile?id=~Aleksandar_Slavov1"
+
+author:
+  name: "Aleksandar Slavov"
+  avatar: "portrait.png"
+  bio: "Independent AI researcher"
+  location: "Bulgaria"
+  email: "slavov2009@outlook.com"
+  github: "Slavov88"
+  cv: "/assets/Aleksandar-Slavov-CV.pdf"
+
+comments:
+  provider: false
+analytics:
+  provider: false
+atom_feed:
+  hide: true
+
+include:
+  - _pages
+  - files
+exclude:
+  - "Gemfile"
+  - "Gemfile.lock"
+  - "node_modules"
+  - "vendor"
+  - "markdown_generator"
+  - "blog"
+  - "files/CV.pdf"
+  - "assets/site.css"
+  - "assets/site.js"
+  - "CONTENT_TODO.md"
+  - "preview.html"
+  - "preview-blog.html"
+
+markdown: kramdown
+highlighter: rouge
+permalink: /:categories/:title/
+timezone: Europe/Sofia
+
+plugins:
+  - jekyll-feed
+  - jekyll-gist
+  - jekyll-paginate
+  - jekyll-redirect-from
+  - jekyll-sitemap
+  - jemoji

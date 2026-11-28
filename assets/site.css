@@ -1,11 +1,11 @@
 :root{
-  color-scheme:dark;
-  --bg:#15171d;
-  --panel:#1d2028;
-  --text:#f2f0ef;
-  --muted:#b7bac4;
-  --accent:#ff6b78;
-  --line:#373a44;
+  color-scheme:light;
+  --bg:#faf7f0;
+  --panel:#f2ebe0;
+  --text:#28231f;
+  --muted:#6c655c;
+  --accent:#913e2c;
+  --line:#ded5c8;
   --max:1120px;
   --sans:Inter,"Segoe UI",Arial,sans-serif
 }
@@ -72,12 +72,14 @@ h1,h2,h3{
 
 h2{
   font-size:clamp(32px,4vw,48px);
-  font-weight:650
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:500
 }
 
 h3{
   font-size:34px;
-  font-weight:650
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:500
 }
 
 p{
@@ -116,8 +118,8 @@ p{
   position:sticky;
   top:0;
   z-index:5;
-  background:rgba(21,23,29,.97);
-  border-bottom:1px solid rgba(55,58,68,.6);
+  background:rgba(250,247,240,.97);
+  border-bottom:1px solid var(--line);
   display:flex;
   align-items:center;
   justify-content:space-between;
@@ -140,11 +142,11 @@ p{
 .site-header nav{
   display:flex;
   align-items:center;
-  gap:32px
+  gap:clamp(14px,2.3vw,32px)
 }
 
 .site-header nav a{
-  font-size:13px;
+  font-size:14px;
   font-weight:600;
   text-decoration:none;
   color:var(--muted);
@@ -161,8 +163,8 @@ p{
 }
 
 .hero{
-  min-height:720px;
-  min-height:min(820px,calc(100svh - 76px));
+  min-height:620px;
+  min-height:min(720px,calc(100svh - 76px));
   position:relative;
   display:grid;
   grid-template-columns:1.55fr 1fr;
@@ -170,6 +172,13 @@ p{
   gap:35px;
   padding-block:92px 108px;
   isolation:isolate
+}
+
+.hero h1{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(58px,9vw,112px);
+  font-weight:500;
+  letter-spacing:-.065em
 }
 
 #network{
